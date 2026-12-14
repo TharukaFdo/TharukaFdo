@@ -22,7 +22,7 @@ Built a public portal for University of Kelaniya researchers to find grants, che
 ### [TicketSpa](https://ticketspa.net/)
 Contributed to a live event-ticketing platform during my full-stack engineering internship at CODESPA. My work covered map-based event discovery, organiser workflows, ticket purchases, and QR check-in. **Next.js · TypeScript · PostgreSQL**
 
-### Scholarship Catalogue
+### [Scholarship Catalogue](https://scholarship-catalogue.vercel.app/)
 Built a searchable catalogue of PhD funding opportunities and university profiles, with filters that make it easier to compare options. **React · TypeScript · Supabase**
 
 **Tools I work with:** Python, PyTorch, Unity, CUDA, TensorRT, TypeScript, React, and PostgreSQL.
