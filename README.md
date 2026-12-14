@@ -16,10 +16,13 @@ I led a project that takes a standard Unity game view and synthesizes a second v
 
 ## Selected work
 
-| Project | What I built |
-| :--- | :--- |
-| [Research & Innovation Support](https://sahantharukafernando.com/research-innovation-support) | A searchable catalogue for research grants, innovation opportunities, and patent guidance, with an AI assistant that answers from published resources. |
-| [EXR Depth Visualizer](https://github.com/TharukaFdo/Depthmap-visualizer) | A tool to inspect floating-point depth maps from Unity or depth-estimation models, one channel at a time or in combination. |
-| [AI-Assisted Software Development Workshop](https://github.com/TharukaFdo/Ai-Workshop) | Workshop materials for exploring how students use AI in software projects and evaluating the resulting engineering evidence. |
+### [Research & Innovation Support](https://sahantharukafernando.com/research-innovation-support)
+Built a public portal for University of Kelaniya researchers to find grants, check eligibility, and locate patent guidance. Its AI assistant answers questions using published catalogue entries and guides. **Next.js · TypeScript · Supabase**
+
+### [TicketSpa](https://ticketspa.net/)
+Contributed to a live event-ticketing platform during my full-stack engineering internship at CODESPA. My work covered map-based event discovery, organiser workflows, ticket purchases, and QR check-in. **Next.js · TypeScript · PostgreSQL**
+
+### [AI-Assisted Software Development Workshop](https://github.com/TharukaFdo/Ai-Workshop)
+Designed a staff workshop on evaluating AI-assisted student software projects. The public materials focus on the engineering evidence students produce alongside the finished application.
 
 **Tools I work with:** Python, PyTorch, Unity, CUDA, TensorRT, TypeScript, React, and PostgreSQL.
